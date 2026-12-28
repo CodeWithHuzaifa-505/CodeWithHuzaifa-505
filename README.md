@@ -1,6 +1,8 @@
 # Hi, I'm Huzaifa Ghouri 👋
 
-**Computer Science** | I build machine learning experiments in Python and small web apps.
+🎓 **Computer Science**, 5th semester at **University of Engineering and Technology, Taxila**
+
+I build machine learning experiments in Python and small web apps.
 
 ## 🛠️ Skills
 - **Machine Learning:** Python, pandas, NumPy, scikit-learn
