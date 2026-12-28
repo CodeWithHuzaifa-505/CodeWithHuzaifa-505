@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Huzaifa Ghouri 👋
 
-<!--
-**CodeWithHuzaifa-505/CodeWithHuzaifa-505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science** | I build machine learning experiments in Python and small web apps.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Machine Learning:** Python, pandas, NumPy, scikit-learn
+- **Web:** HTML, JavaScript
+- **Tools:** Google Colab, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### [ML Projects](https://github.com/CodeWithHuzaifa-505/ML-Projects)
+- K-Nearest Neighbors classification, comparing accuracy across values of K
+- Logistic Regression on a global health dataset
+- Titanic: Logistic Regression vs Decision Tree vs Random Forest
+
+### [CodeAlpha App Development Tasks](https://github.com/CodeWithHuzaifa-505/codealpha_tasks/tree/main/App%20Development%20Tasks)
+- **FlashMind:** flashcard quiz app
+- **QuoteFlow:** random quote generator
+- **PulseTrack:** fitness tracker
+- **LinguaFlow:** language learning app
+
+## 🌱 Currently learning
+Machine Learning
+
+## 📫 Connect with me
+- **LinkedIn:** [huzaifa-ghouri](https://www.linkedin.com/in/huzaifa-ghouri-119385374)
+- **Email:** [ghourihuzaifa505@gmail.com](mailto:ghourihuzaifa505@gmail.com)
