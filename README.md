@@ -33,3 +33,4 @@ I build machine learning experiments in Python and small web apps. I am currentl
 | [CodeAlpha App Tasks](https://github.com/CodeWithHuzaifa-505/codealpha_tasks) | Flashcard quiz, quote generator, fitness tracker and language learning app | HTML, JavaScript |
 | [CGPA Calculator](https://github.com/CodeWithHuzaifa-505/CGPA-Calculator) | GPA and CGPA calculator with an editable grading scale | HTML, CSS, JavaScript |
 | [Weather Prediction](https://github.com/CodeWithHuzaifa-505/Weather-Prediction) | Next-day weather estimate with accuracy testing on past data | JavaScript, Open-Meteo API |
+| [ML Weather Predictor](https://github.com/CodeWithHuzaifa-505/ML-Weather-Predictor) | Next-day temperature and rain prediction with model comparison | Python, scikit-learn, Streamlit |
